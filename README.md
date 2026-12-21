@@ -1,6 +1,6 @@
 # FINOVIX AI — Privacy-First Personal Finance Assistant
 
-> 🏆 **3rd Prize Winner (₹3,500)** — Decathlon Online Hackathon (5-Member Team)
+> 🏆 **3rd Prize Winner (₹3,500)** — PU Digital Hackathon (5-Member Team)
 
 **FINOVIX AI** is a full-stack, privacy-first personal finance assistant and offline-capable Progressive Web App (PWA) built for everyday Indian users. It combines a browser-local financial ledger, a deterministic local analytics engine, interactive 3D visuals, NSE market candlestick charts, Indian financial fraud alerts, and a multilingual AI money coach (**FinoChat / AI Financial Copilot**) supporting **English, हिंदी, and Hinglish**.
 
