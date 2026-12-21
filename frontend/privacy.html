@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" class="finovix-dashboard-theme">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="privacy.title">Finovix — Privacy &amp; Data Controls</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+</head>
+<body class="landing-page" data-page="privacy">
+  <spline-viewer class="spline-bg" url="/scene.splinecode"></spline-viewer>
+  <div id="bg-scrim" class="bg-scrim" aria-hidden="true"></div>
+
+  <header id="site-header" class="landing-site-header"></header>
+
+  <main id="privacy-hub" class="page-main-offset">
+    <div class="container">
+      <div class="section-header compact-header">
+        <span class="section-kicker" data-i18n="privacy.kicker">YOUR MONEY, YOUR PRIVACY</span>
+        <h1 class="section-title" data-i18n="privacy.heading">How Finovix Protects Your Data</h1>
+        <p class="section-subtitle" data-i18n="privacy.subtitle">
+          Your financial statements stay on your device—never uploaded to external cloud databases or shared with third parties.
+        </p>
+      </div>
+
+      <!-- Offline Private Mode & 3-Step Privacy Architecture -->
+      <section class="fintech-card privacy-architecture-card">
+        <div class="privacy-toggle-banner">
+          <div class="privacy-toggle-copy">
+            <span id="privacy-state-badge" class="badge badge-fern" data-i18n="privacy.badge">PRIVATE DEVICE MODE</span>
+            <h2 style="margin: 10px 0 6px;" data-i18n="privacy.modeTitle">Offline Private Mode</h2>
+            <p class="card-desc" data-i18n="privacy.modeCopy">
+              Turn this ON anytime to run Finovix 100% inside your browser without connecting to any backend or Gmail service.
+            </p>
+          </div>
+
+          <div class="privacy-controls-right">
+            <label class="switch-control" for="privacy-mode-toggle">
+              <input type="checkbox" id="privacy-mode-toggle" />
+              <span class="switch-slider"></span>
+              <span id="privacy-toggle-text" class="switch-label" data-i18n="privacy.modeState" data-i18n-state="OFF">Offline Private Mode: OFF</span>
+            </label>
+
+            <button type="button" id="wipe-storage-btn" class="btn btn-secondary btn-sm">
+              <span data-i18n="privacy.clearData">Clear Saved Data</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="privacy-feedback-bar" class="privacy-feedback-bar" hidden></div>
+
+        <div class="privacy-diagram-grid">
+          <div class="diagram-node">
+            <div class="diagram-step-head">
+              <span class="step-num tabular-nums">01</span>
+              <span class="mono-tag" data-i18n="privacy.localStorage">LOCAL STORAGE</span>
+            </div>
+            <h3 data-i18n="privacy.localTitle">Stays on Your Device</h3>
+            <p class="card-desc" data-i18n="privacy.localCopy">
+              Uploaded CSVs and simulated alerts are saved locally inside your own browser storage.
+            </p>
+          </div>
+
+          <div class="diagram-connector" aria-hidden="true">&bull;</div>
+
+          <div class="diagram-node">
+            <div class="diagram-step-head">
+              <span class="step-num tabular-nums">02</span>
+              <span class="mono-tag" data-i18n="privacy.readOnly">READ-ONLY</span>
+            </div>
+            <h3 data-i18n="privacy.passwordTitle">No Bank Passwords</h3>
+            <p class="card-desc" data-i18n="privacy.passwordCopy">
+              Finovix never asks for net-banking logins, card PINs, or OTP codes.
+            </p>
+          </div>
+
+          <div class="diagram-connector" aria-hidden="true">&bull;</div>
+
+          <div class="diagram-node">
+            <div class="diagram-step-head">
+              <span class="step-num tabular-nums">03</span>
+              <span class="mono-tag" data-i18n="privacy.reset">ONE-CLICK RESET</span>
+            </div>
+            <h3 data-i18n="privacy.controlTitle">Full Data Control</h3>
+            <p class="card-desc" data-i18n="privacy.controlCopy">
+              Clear all stored transactions anytime with one click using the button above.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy FAQ Accordion -->
+      <section class="section-block-sm">
+        <div class="section-header compact-header">
+          <span class="section-kicker" data-i18n="privacy.questions">COMMON QUESTIONS</span>
+          <h2 class="section-title" data-i18n="privacy.faqTitle">Privacy FAQ</h2>
+        </div>
+
+        <div class="faq-accordion">
+          <details class="fintech-card faq-item" open>
+            <summary class="faq-question">
+              <span data-i18n="privacy.faq1.question">1. Does Finovix upload my bank statements to a public cloud server?</span>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="privacy.faq1.answer">
+                No. Your transactions are parsed and stored privately inside your browser's local storage so they persist across pages on your device.
+              </p>
+            </div>
+          </details>
+
+          <details class="fintech-card faq-item">
+            <summary class="faq-question">
+              <span data-i18n="privacy.faq2.question">2. What happens when Offline Private Mode is turned ON?</span>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="privacy.faq2.answer">
+                All network requests to the local Python/Gmail backend are blocked immediately, and every chart, alert simulator, and money tool runs strictly offline in JavaScript.
+              </p>
+            </div>
+          </details>
+
+          <details class="fintech-card faq-item">
+            <summary class="faq-question">
+              <span data-i18n="privacy.faq3.question">3. Need help with an account or data question?</span>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                <span data-i18n="privacy.faq3.before">Reach out anytime through our dedicated </span><a href="/contact" class="text-wheat" data-i18n="privacy.contactSupport">Contact Support</a><span data-i18n="privacy.faq3.after"> page.</span>
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="landing-site-footer"></footer>
+
+  <script src="/i18n.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

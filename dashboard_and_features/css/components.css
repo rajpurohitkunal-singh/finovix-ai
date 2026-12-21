@@ -1,0 +1,226 @@
+button,
+input,
+select,
+dialog {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 10px;
+  padding: 10px 13px;
+  max-width: 100%;
+}
+button,
+a {
+  cursor: pointer;
+}
+button {
+  justify-content: center;
+  font-weight: 500;
+}
+button:active {
+  transform: scale(0.97);
+}
+.language-switcher { position: relative; flex: none; }
+.language-switcher-toggle {
+  display: inline-flex;
+  min-width: 46px;
+  min-height: 40px;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  color: var(--mut);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.language-switcher-toggle svg { width: 18px; height: 18px; flex: none; }
+.language-switcher-menu {
+  position: absolute;
+  z-index: 100;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  min-width: 154px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+.language-switcher-menu[hidden] { display: none; }
+.language-switcher-menu button {
+  justify-content: flex-start;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  white-space: nowrap;
+}
+.language-switcher-menu button:hover,
+.language-switcher-menu button[aria-checked="true"] { background: var(--up); }
+#install-finovix,
+#finovix-offline-ready {
+  display: none;
+  margin-top: 12px;
+}
+.finovix-offline-ready #finovix-offline-ready {
+  display: block;
+}
+.can-install-finovix #install-finovix {
+  display: flex;
+}
+.primary {
+  background: var(--btn);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+}
+.plain {
+  background: none;
+  border: none;
+  padding: 8px;
+}
+.link {
+  color: var(--p);
+  padding: 0;
+  border: none;
+  background: none;
+}
+.avatar,
+.tile {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  background: color-mix(in srgb, var(--c, var(--p)) 15%, var(--card));
+  color: var(--c, var(--p));
+  font-weight: 600;
+}
+.tile {
+  border-radius: 11px;
+}
+.search {
+  margin-right: auto;
+  width: min(34vw, 410px);
+  justify-content: flex-start;
+  color: var(--mut);
+}
+.global-search-results {
+  display: grid;
+  gap: 4px;
+  max-height: min(55vh, 460px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.global-search-results section {
+  display: grid;
+  gap: 4px;
+  padding: 5px 0;
+}
+.global-search-results h3 {
+  margin: 4px 8px;
+  color: var(--mut);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.search-page-result,
+.search-all-transactions,
+.search-transaction-result {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 9px 10px;
+  text-align: left;
+}
+.search-transaction-result {
+  display: grid;
+  justify-items: start;
+  gap: 3px;
+}
+.search-transaction-title {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.search-transaction-meta {
+  color: var(--mut);
+  font-size: 12px;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.search-transaction-result.positive .search-transaction-title {
+  color: var(--g);
+}
+.search-transaction-credit {
+  color: var(--g);
+  font-weight: 600;
+}
+.search-all-transactions {
+  color: var(--p);
+  font-size: 13px;
+}
+.search-no-results {
+  margin: 8px 10px;
+  color: var(--mut);
+  font-size: 13px;
+}
+.global-search-results [data-search-result]:focus-visible {
+  outline: 2px solid var(--p);
+  outline-offset: -2px;
+  background: color-mix(in srgb, var(--p) 10%, var(--card));
+}
+kbd {
+  margin-left: auto;
+}
+.dot {
+  position: relative;
+}
+.dot:after {
+  content: "";
+  position: absolute;
+  background: var(--r);
+  border-radius: 100%;
+  width: 7px;
+  height: 7px;
+  right: 7px;
+  top: 6px;
+}
+dialog {
+  width: 460px;
+  padding: 26px;
+  color: var(--ink);
+  border-radius: 18px;
+}
+dialog.global-search-dialog {
+  box-sizing: border-box;
+  width: min(460px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+}
+dialog::backdrop {
+  background: #020412aa;
+  backdrop-filter: blur(5px);
+}
+label {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0;
+}
+#toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--up);
+  padding: 14px;
+  border-radius: 12px;
+  z-index: 9;
+}
+#toast:empty {
+  display: none;
+}

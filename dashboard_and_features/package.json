@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.21.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

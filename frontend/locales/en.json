@@ -1,0 +1,511 @@
+{
+  "language.select": "Language",
+  "language.english": "English",
+  "nav.main": "Main navigation",
+  "nav.home": "Home",
+  "nav.features": "Features",
+  "nav.faq": "FAQ",
+  "nav.login": "Login",
+  "nav.openMenu": "Open menu",
+  "nav.closeMenu": "Close menu",
+  "nav.privacy": "Privacy",
+  "nav.contact": "Contact",
+  "nav.brandHome": "Finovix home",
+  "landing.title": "Finovix — Know where every rupee goes",
+  "landing.description": "A private, clear view of your money—built for everyday life in India.",
+  "landing.eyebrow": "PRIVATE MONEY TRACKER",
+  "landing.hero.titleFirst": "Know where every rupee goes.",
+  "landing.hero.titleSecond": "Without the clutter.",
+  "landing.hero.copy": "Track UPI and bank spends, find forgotten subscriptions, and save more—with your money data kept private on your device.",
+  "landing.hero.getStarted": "Get Started",
+  "landing.hero.seeFeatures": "See Features",
+  "landing.hero.scroll": "Scroll to features",
+  "landing.features.kicker": "A CLEARER WAY TO MANAGE MONEY",
+  "landing.features.title": "What makes Finovix different",
+  "landing.features.subtitle": "Useful money tools, without the noise.",
+  "landing.features.privacy.title": "Privacy comes first",
+  "landing.features.privacy.copy": "Your financial data stays on your device, under your control.",
+  "landing.features.upi.title": "Understands UPI and bank alerts",
+  "landing.features.upi.copy": "Bring everyday payment alerts into one simple money picture.",
+  "landing.features.subscriptions.title": "Find subscription leaks",
+  "landing.features.subscriptions.copy": "Spot recurring charges that may no longer be worth keeping.",
+  "landing.features.budget.title": "Know when you’re close",
+  "landing.features.budget.copy": "Get a heads-up when your daily budget reaches 90%.",
+  "landing.features.coach.title": "Talk money in plain English",
+  "landing.features.coach.copy": "Ask your money coach questions and get clear, practical answers.",
+  "landing.features.goals.title": "Make room for a trip",
+  "landing.features.goals.copy": "Build a simple 30-day savings plan for your next getaway.",
+  "landing.india.kicker": "MONEY THAT FEELS LIKE YOUR LIFE",
+  "landing.india.title": "Built for Indian life",
+  "landing.india.subtitle": "From everyday chai to the big moments worth planning for.",
+  "landing.india.festivals.title": "Festivals and family",
+  "landing.india.festivals.copy": "Make space in the budget for Diwali, gifts, and festive travel.",
+  "landing.india.wedding.title": "Wedding-season savings",
+  "landing.india.wedding.copy": "Keep the celebrations joyful while planning for the costs ahead.",
+  "landing.india.goals.title": "Small steps, bigger goals",
+  "landing.india.goals.copy": "Keep an eye on recurring chit fund, SIP, and RD contributions.",
+  "landing.india.essentials.title": "The everyday essentials",
+  "landing.india.essentials.copy": "See how rent, school fees, groceries, chai, and auto fares add up.",
+  "landing.how.kicker": "THREE SIMPLE STEPS",
+  "landing.how.title": "How it works",
+  "landing.how.start.title": "Get started",
+  "landing.how.start.copy": "Open Finovix and set up your personal money space.",
+  "landing.how.activity.title": "Add your activity",
+  "landing.how.activity.copy": "Use your bank alerts or add a statement to get started.",
+  "landing.how.view.title": "Get a clearer view",
+  "landing.how.view.copy": "Explore your spending, subscriptions, and next steps.",
+  "landing.faq.kicker": "GOOD TO KNOW",
+  "landing.faq.title": "Frequently asked questions",
+  "landing.faq.subtitle": "A few quick answers before you get started.",
+  "landing.faq.safe.question": "Is my financial data safe?",
+  "landing.faq.safe.answer": "Finovix is designed with privacy in mind. Your financial data stays on your device and remains under your control.",
+  "landing.faq.password.question": "Do you need my bank password?",
+  "landing.faq.password.answer": "No. Finovix does not ask for your net-banking password, card PIN, or OTP.",
+  "landing.faq.upi.question": "Does Finovix work with UPI?",
+  "landing.faq.upi.answer": "You can review UPI activity through the bank alerts and transaction information you add to Finovix.",
+  "landing.faq.free.question": "Is Finovix free?",
+  "landing.faq.free.answer": "Availability and pricing may depend on the version you are using. Open Finovix to see what is currently available.",
+  "landing.faq.delete.question": "Can I delete my data?",
+  "landing.faq.delete.answer": "You stay in control of information saved in your browser. Visit the Privacy page to learn about your data options.",
+  "landing.faq.budget.question": "How does the 90% budget alert work?",
+  "landing.faq.budget.answer": "Finovix can let you know when your spending reaches 90% of a daily budget, giving you time to adjust.",
+  "landing.faq.statement.question": "Can I use a bank statement instead of alerts?",
+  "landing.faq.statement.answer": "Yes. You can add a statement in the app to review your transactions and get insights.",
+  "landing.faq.help.question": "What if I need help?",
+  "landing.faq.help.before": "Visit our ",
+  "landing.faq.help.link": "Contact",
+  "landing.faq.help.after": " page and send us a note.",
+  "landing.feedback.kicker": "YOUR VOICE MATTERS",
+  "landing.feedback.title": "Help us make Finovix better",
+  "landing.feedback.subtitle": "Have a thought or a question? Leave a note for the team.",
+  "landing.feedback.name": "Name",
+  "landing.feedback.optional": "(optional)",
+  "landing.feedback.namePlaceholder": "Your name",
+  "landing.feedback.message": "Your feedback",
+  "landing.feedback.messagePlaceholder": "What would make Finovix more useful for you?",
+  "landing.feedback.submit": "Send feedback",
+  "landing.feedback.thanksNamed": "Thank you, {name}. Your feedback has been noted.",
+  "landing.feedback.thanks": "Thank you. Your feedback has been noted.",
+  "landing.footer.tagline": "Know where every rupee goes. Without the clutter.",
+  "login.title": "Login — Finovix AI",
+  "login.eyebrow": "YOUR MONEY, IN FOCUS",
+  "login.heading": "Welcome back",
+  "login.subtitle": "Sign in to continue to your Finovix dashboard.",
+  "login.id": "Email / User ID",
+  "login.idPlaceholder": "you@example.com",
+  "login.password": "Password",
+  "login.passwordPlaceholder": "Enter your password",
+  "login.showPassword": "Show password",
+  "login.hidePassword": "Hide password",
+  "login.show": "Show",
+  "login.hide": "Hide",
+  "login.submit": "Login",
+  "login.loggingIn": "Logging in...",
+  "login.demo": "Demo access:",
+  "login.invalid": "Invalid ID or password",
+  "login.required": "Enter your email / user ID and password.",
+  "login.back": "← Back to home",
+  "privacy.title": "Finovix — Privacy & Data Controls",
+  "privacy.kicker": "YOUR MONEY, YOUR PRIVACY",
+  "privacy.heading": "How Finovix Protects Your Data",
+  "privacy.subtitle": "Your financial statements stay on your device and are never uploaded automatically. Optional AI parsing sends only masked extracted text after you approve.",
+  "privacy.badge": "PRIVATE DEVICE MODE",
+  "privacy.badgeOn": "PRIVATE DEVICE MODE: ON",
+  "privacy.modeTitle": "Offline Private Mode",
+  "privacy.modeCopy": "Turn this ON anytime to run Finovix 100% inside your browser without connecting to any backend or Gmail service.",
+  "privacy.modeState": "Offline Private Mode: {state}",
+  "privacy.on": "ON",
+  "privacy.off": "OFF",
+  "privacy.clearData": "Clear Saved Data",
+  "privacy.savedCleared": "Saved Finovix data has been cleared from this browser.",
+  "privacy.localStorage": "LOCAL STORAGE",
+  "privacy.localTitle": "Stays on Your Device",
+  "privacy.localCopy": "Uploaded CSVs and simulated alerts are saved locally inside your own browser. PDF statements are processed on your device.",
+  "privacy.readOnly": "READ-ONLY",
+  "privacy.passwordTitle": "No Bank Passwords",
+  "privacy.passwordCopy": "Finovix never asks for net-banking logins, card PINs, or OTP codes.",
+  "privacy.reset": "ONE-CLICK RESET",
+  "privacy.controlTitle": "Full Data Control",
+  "privacy.controlCopy": "Clear all stored transactions anytime with one click using the button above.",
+  "privacy.questions": "COMMON QUESTIONS",
+  "privacy.faqTitle": "Privacy FAQ",
+  "privacy.faq1.question": "1. Does Finovix upload my bank statements to a public cloud server?",
+  "privacy.faq1.answer": "No. Your transactions are parsed and stored privately inside your browser's local storage so they persist across pages on your device.",
+  "privacy.faq2.question": "2. What happens when Offline Private Mode is turned ON?",
+  "privacy.faq2.answer": "All network requests to the local Python/Gmail backend are blocked immediately, and every chart, alert simulator, and money tool runs strictly offline in JavaScript.",
+  "privacy.faq3.question": "3. Need help with an account or data question?",
+  "privacy.faq3.answer": "Reach out anytime through our dedicated Contact Support page.",
+  "privacy.faq3.before": "Reach out anytime through our dedicated ",
+  "privacy.faq3.after": " page.",
+  "privacy.contactSupport": "Contact Support",
+  "contact.title": "Finovix — Contact Support",
+  "contact.kicker": "WE ARE HERE TO HELP",
+  "contact.heading": "Contact Finovix",
+  "contact.subtitle": "Have a question about importing a bank statement, Gmail alert setup, or privacy controls? Send us a note below.",
+  "contact.badge": "SUPPORT & OFFICE",
+  "contact.getInTouch": "Get in Touch",
+  "contact.response": "Our team responds within one business day. For data control settings, visit Privacy & Data Controls.",
+  "contact.responseBefore": "Our team responds within one business day. For data control settings, visit ",
+  "contact.privacyLink": "Privacy & Data Controls",
+  "contact.email": "Support Email",
+  "contact.phone": "Phone Support (Mon–Sat, 9:30 AM – 6:30 PM IST)",
+  "contact.address": "Office Address",
+  "contact.name": "Your Name",
+  "contact.namePlaceholder": "Aarav Patel",
+  "contact.emailAddress": "Email Address",
+  "contact.emailPlaceholder": "aarav@example.com",
+  "contact.topic": "Topic",
+  "contact.topicStatement": "Bank Statement or Gmail Alert Help",
+  "contact.topicPrivacy": "Privacy & Data Question",
+  "contact.topicFeature": "Suggest a New Feature",
+  "contact.topicGeneral": "General Inquiry",
+  "contact.message": "Message",
+  "contact.messagePlaceholder": "How can we help you?",
+  "contact.send": "Send Message",
+  "contact.thanks": "Thank you, {name}. Your message has been received and our team will reply soon.",
+  "contact.defaultName": "Friend"
+  ,"common.localAI": "Local AI"
+  ,"nav.dashboard": "Dashboard"
+  ,"nav.transactions": "Transactions"
+  ,"nav.plans": "My Plans"
+  ,"nav.analytics": "Spending Analytics"
+  ,"nav.finoChat": "FinoChat"
+  ,"nav.savingsGoals": "Savings Goals"
+  ,"nav.investments": "Investment Insights"
+  ,"nav.notifications": "Notifications"
+  ,"nav.settings": "Settings"
+  ,"nav.profile": "Profile"
+  ,"nav.cashFlow": "Cash Flow Forecast"
+  ,"nav.scamRadar": "Scam Radar"
+  ,"nav.logout": "Logout"
+  ,"nav.search": "Search"
+  ,"nav.toggleNavigation": "Toggle navigation"
+  ,"nav.toggleTheme": "Toggle theme"
+  ,"dashboard.workspace": "Demo Workspace"
+  ,"scam.subtitle": "Ongoing financial scams in India and how to stay safe."
+  ,"scam.lastUpdated": "Last updated"
+  ,"scam.refresh": "Refresh"
+  ,"scam.liveUnavailable": "Live headlines unavailable right now, showing common scams"
+  ,"scam.aiDisclaimer": "Summaries and tips are AI-generated from headlines. Verify with official sources."
+  ,"scam.whatToDo": "What to do"
+  ,"scam.aiTip": "AI tip"
+  ,"scam.commonScam": "Common scam"
+  ,"scam.news": "News"
+  ,"scam.readMore": "Read more"
+  ,"scam.all": "All"
+  ,"scam.howToStaySafe": "How to stay safe"
+  ,"scam.help": "Need help?"
+  ,"scam.call1930": "Call 1930"
+  ,"scam.cybercrime": "cybercrime.gov.in"
+  ,"settings.preferences": "Preferences"
+  ,"settings.theme": "Theme"
+  ,"settings.currency": "Currency"
+  ,"settings.change": "Change"
+  ,"settings.currencyNote": "Changing currency relabels amounts without conversion."
+  ,"settings.browserStorage": "Browser storage"
+  ,"settings.storageNote": "Stored locally without encryption. PDF statements are processed on this device; the PDF and its password are not uploaded. Export a backup before clearing browser data."
+  ,"settings.export": "Export JSON"
+  ,"settings.import": "Import JSON"
+  ,"settings.resetDemo": "Reset demo data"
+  ,"settings.startEmpty": "Start empty"
+  ,"settings.install": "Install FINOVIX"
+  ,"settings.installHelp": "In Chrome on Android, open the browser menu and choose Install app or Add to Home screen. After the first load, your saved records are available offline. Online assistant features need a connection to the FINOVIX server."
+  ,"settings.offlineReady": "Offline access is ready in this browser."
+  ,"settings.installButton": "Install app"
+  ,"profile.tagline": "Your Money. Your Intelligence. Your Future."
+  ,"profile.edit": "Edit profile"
+  ,"pdf.upload": "Upload PDF statement"
+  ,"pdf.passwordTitle": "This statement is password protected"
+  ,"pdf.password": "Password"
+  ,"pdf.unlock": "Unlock"
+  ,"pdf.wrongPassword": "Wrong password, try again"
+  ,"pdf.preview": "Review transactions"
+  ,"pdf.import": "Import"
+  ,"pdf.scanned": "This looks like a scanned PDF. Please upload a CSV instead."
+  ,"pdf.noTransactions": "No transactions found in this statement."
+  ,"pdf.corrupt": "This PDF could not be read. Please choose another file."
+  ,"pdf.totalsWarning": "Totals don't match the statement, please review."
+  ,"pdf.aiNotice": "Only masked statement text will be sent for AI parsing. Continue?"
+  ,"pdf.tryAI": "Try AI parsing"
+  ,"search.pages": "Pages"
+  ,"search.transactions": "Transactions"
+  ,"search.seeAll": "See all results in Transactions"
+  ,"search.noResults": "No results for '{query}'"
+  ,"common.cancel": "Cancel"
+  ,"common.close": "Close"
+  ,"common.retry": "Retry"
+  ,"scam.safetyTip": "Safety tip"
+  ,"scam.filterAlerts": "Filter scam alerts"
+  ,"scam.noAlerts": "No current alerts."
+  ,"scam.safePause": "Pause before paying. Scammers often create urgency or pressure."
+  ,"scam.safeSecrets": "Never share your UPI PIN, OTP, passwords, or screen access with anyone."
+  ,"scam.safeVerify": "Verify people, payment requests, apps, and investment offers through official sources."
+  ,"scam.reportFraud": "Report cyber financial fraud by calling"
+  ,"scam.orVisit": "or visiting"
+  ,"scam.type.UPI/QR": "UPI/QR"
+  ,"scam.type.KYC": "KYC"
+  ,"scam.type.Investment/Trading": "Investment/Trading"
+  ,"scam.type.Digital arrest": "Digital arrest"
+  ,"scam.type.Loan app": "Loan app"
+  ,"scam.type.Job": "Job"
+  ,"scam.type.Deepfake": "Deepfake"
+  ,"scam.type.Other": "Other"
+  ,"pdf.uploadHelp": "Select a bank statement PDF up to 10 MB. It is parsed on this device."
+  ,"pdf.choose": "Choose PDF"
+  ,"pdf.chooseError": "Choose a PDF file."
+  ,"pdf.sizeError": "PDF files must be 10 MB or smaller."
+  ,"pdf.passwordHelp": "Enter the password to unlock this PDF. The password stays on this device."
+  ,"pdf.reading": "Reading statement"
+  ,"pdf.loading": "Loading PDF tools and preparing the statement…"
+  ,"pdf.title": "Statement import"
+  ,"pdf.detectedFormat": "Detected format"
+  ,"pdf.date": "Date"
+  ,"pdf.description": "Description"
+  ,"pdf.amount": "Amount"
+  ,"pdf.type": "Type"
+  ,"pdf.category": "Category"
+  ,"pdf.row": "row"
+  ,"pdf.rows": "rows"
+  ,"pdf.willSkip": "will be skipped."
+  ,"pdf.fewerRows": "Fewer than 3 transactions were parsed."
+  ,"pdf.aiNoticeTitle": "AI parsing privacy notice"
+  ,"pdf.sendMasked": "Send masked text"
+  ,"pdf.aiRunning": "Trying AI parsing"
+  ,"pdf.aiSending": "Sending only the masked statement text…"
+  ,"pdf.aiUnavailable": "AI parsing is temporarily unavailable."
+  ,"pdf.aiNoRows": "AI parsing did not find any valid transactions."
+  ,"pdf.noSelection": "Select at least one transaction to import."
+  ,"scam.common.1.title": "UPI collect-request scam"
+  ,"scam.common.1.summary": "A fraudster may ask you to approve a collect request while pretending to send you money."
+  ,"scam.common.1.action": "Never share your UPI PIN; receiving money never requires approving a collect request."
+  ,"scam.common.2.title": "Fake KYC update"
+  ,"scam.common.2.summary": "A scammer may impersonate a bank and claim your account will be blocked unless KYC is updated."
+  ,"scam.common.2.action": "Update KYC only through your bank's official app, website, or branch."
+  ,"scam.common.3.title": "Digital arrest scam"
+  ,"scam.common.3.summary": "Scammers may impersonate officials and threaten people over calls or video chats."
+  ,"scam.common.3.action": "No legitimate agency can arrest you over a video call; contact police independently."
+  ,"scam.common.4.title": "Fake trading app or investment offer"
+  ,"scam.common.4.summary": "Fraudulent trading apps and investment offers can promise returns to attract deposits."
+  ,"scam.common.4.action": "Verify intermediaries on SEBI's official website before transferring money."
+  ,"scam.common.5.title": "Loan app harassment"
+  ,"scam.common.5.summary": "Some predatory loan apps misuse personal data and pressure borrowers."
+  ,"scam.common.5.action": "Check the lender's RBI-regulated status and app permissions before borrowing."
+  ,"scam.common.6.title": "QR code payment scam"
+  ,"scam.common.6.summary": "A QR code can lead to a payment request instead of sending money to you."
+  ,"scam.common.6.action": "Scan only trusted QR codes and verify the payee and amount before approving."
+  ,"search.title": "Search FINOVIX"
+  ,"search.label": "Pages and transactions"
+  ,"search.results": "Search results"
+  ,"dashboard.totalBalance": "Total balance"
+  ,"dashboard.monthlyIncome": "Monthly income"
+  ,"dashboard.monthlyExpenses": "Monthly expenses"
+  ,"dashboard.totalSavings": "Total savings"
+  ,"dashboard.cashFlow": "Cash flow"
+  ,"dashboard.income": "Income"
+  ,"dashboard.expenses": "Expenses"
+  ,"dashboard.financialHealth": "Financial health"
+  ,"dashboard.outOf100": "out of 100"
+  ,"dashboard.excellent": "Excellent"
+  ,"dashboard.good": "Good"
+  ,"dashboard.needsAttention": "Needs attention"
+  ,"dashboard.reviewLimits": "Review category limits."
+  ,"dashboard.goalContributions": "Build your goal contributions."
+  ,"dashboard.spendingPlan": "Keep your spending within plan."
+  ,"dashboard.recentTransactions": "Recent transactions"
+  ,"dashboard.viewAll": "View all →"
+  ,"dashboard.forecast30": "30-day cash flow forecast"
+  ,"dashboard.openForecast": "Open forecast"
+  ,"dashboard.spendingByCategory": "Spending by category"
+  ,"dashboard.monthlySpending": "Monthly spending"
+  ,"dashboard.lastMonths": "Last {count} months"
+  ,"dashboard.noEarlierData": "No earlier data"
+  ,"dashboard.lowestBalanceOn": "Lowest balance: {amount} on {date}"
+  ,"dashboard.explainScore": "Explain score"
+  ,"transactions.history": "Transaction history"
+  ,"transactions.importCSV": "Import CSV"
+  ,"transactions.exportCSV": "Export CSV"
+  ,"transactions.search": "Search transactions"
+  ,"transactions.allCategories": "All categories"
+  ,"transactions.allTypes": "All types"
+  ,"transactions.newest": "Newest"
+  ,"transactions.oldest": "Oldest"
+  ,"transactions.largest": "Largest"
+  ,"transactions.clear": "Clear"
+  ,"transactions.noMatches": "No matching transactions"
+  ,"budgets.monthly": "Monthly budgets"
+  ,"budgets.renew": "Limits renew each month."
+  ,"transactions.imported": "Imported transaction"
+  ,"transactions.categoryFor": "Category for"
+  ,"transactions.dateFrom": "from"
+  ,"transactions.dateTo": "to"
+  ,"dashboard.smartAlerts": "Smart alerts"
+  ,"dashboard.cashFlowCard": "Cash flow"
+  ,"dashboard.financialHealthCard": "Financial health"
+  ,"dashboard.marketCandles": "Market candles"
+  ,"dashboard.manualPortfolio": "Manual portfolio"
+  ,"dashboard.holdings": "Holdings"
+  ,"dashboard.projectedCash": "Projected cash balance"
+  ,"dashboard.startingCash": "Starting cash"
+  ,"dashboard.whatIf": "What-if simulator"
+  ,"dashboard.expectedPayments": "Expected payments"
+  ,"dashboard.transactionHistory": "Transaction history"
+  ,"dashboard.finoChat": "FinoChat"
+  ,"category.food": "Food"
+  ,"category.shopping": "Shopping"
+  ,"category.transport": "Transport"
+  ,"category.entertainment": "Entertainment"
+  ,"category.education": "Education"
+  ,"category.healthcare": "Healthcare"
+  ,"category.bills": "Bills"
+  ,"category.others": "Others"
+  ,"category.salary": "Salary"
+  ,"category.freelance": "Freelance"
+  ,"category.interest": "Interest"
+  ,"transaction.income": "Income"
+  ,"transaction.expense": "Expense"
+  ,"dashboard.totalBalanceAlt": "Total balance"
+  ,"dashboard.transactionRow": "transaction"
+  ,"budget.edit": "Edit"
+  ,"budget.add": "+ Add budget"
+  ,"budget.remaining": "remaining"
+  ,"budget.over": "over"
+  ,"budget.threshold": "threshold reached"
+  ,"goal.contribute": "+ Contribute"
+  ,"goal.completed": "Completed"
+  ,"goal.estimated": "Estimated completion"
+  ,"goal.at": "at"
+  ,"goal.policy": "Savings are earmarked within your balance. Contributions do not create expenses. Monthly amounts are planning assumptions."
+  ,"forecast.lowestBalance": "Lowest balance"
+  ,"forecast.day30Balance": "Day 30 balance"
+  ,"forecast.currentPlan": "Current plan"
+  ,"forecast.whatIf": "What-if"
+  ,"forecast.details": "View daily balances and payments"
+  ,"forecast.noPayments": "No payments"
+  ,"forecast.estimates": "Estimates use your recorded cash balance and the expected payments below. Balances are calculated at the end of each day."
+  ,"forecast.simulator": "What-if simulator"
+  ,"forecast.simulatorHelp": "Try an extra purchase or move a planned expense to another day. Your saved records stay the same."
+  ,"forecast.expectedHelp": "Add expected income and bills here. These entries are separate from your transaction ledger."
+  ,"forecast.empty": "No upcoming payments yet."
+  ,"forecast.suggestFromStatement": "Suggest from my statement"
+  ,"forecast.suggestionsNotice": "Suggested from imported transactions; these stay separate from your transaction ledger."
+  ,"forecast.noRecurringItems": "No recurring items found in imported transactions."
+  ,"forecast.addSelected": "Add selected"
+  ,"forecast.selectSuggestion": "Select at least one suggestion to add."
+  ,"forecast.suggestionsAdded": "Expected payments added"
+  ,"forecast.purchaseAmountError": "Enter a positive amount with up to two decimal places."
+  ,"forecast.open": "Open cash flow forecast"
+  ,"investment.invested": "Invested"
+  ,"investment.history": "Transaction history"
+  ,"investment.price": "Price"
+  ,"investment.market": "Market"
+  ,"investment.index": "INDEX"
+  ,"chat.prompt": "Ask a financial question in English, हिंदी, or Hinglish. FINOVIX calculates spending comparisons locally. Gemini answers questions about budgeting, credit, investing, and the stock market."
+  ,"chat.suggestion1": "Where did my money go this month?"
+  ,"chat.suggestion2": "Which category costs me the most?"
+  ,"chat.suggestion3": "How much can I save?"
+  ,"chat.suggestion4": "Where am I overspending?"
+  ,"chat.suggestion5": "Compare my spending with last month"
+  ,"chat.suggestion6": "Why did I spend more this month?"
+  ,"chat.suggestion7": "How much will I have at the end of this month?"
+  ,"chat.suggestion8": "Give me a monthly financial summary."
+  ,"chat.suggestion9": "Will I have a cash shortfall in the next 30 days?"
+  ,"app.close": "Close"
+  ,"dashboard.lastMonth": "vs last month"
+  ,"dashboard.personalFinance": "Personal Finance"
+  ,"pdf.totals": "{count} transactions, Debits {debits}, Credits {credits}"
+  ,"pdf.duplicates": "{count} duplicate rows will be skipped."
+  ,"pdf.noNew": "No new transactions to import; {count} duplicates were skipped."
+  ,"pdf.importedCount": "Imported {count} transactions; skipped {skipped} duplicates."
+  ,"pdf.importTransaction": "Import transaction {index}"
+  ,"pdf.alreadyImported": "Already imported"
+  ,"scam.commonDisclaimer": "Common scam information and safety tips are general guidance. Verify with official sources."
+  ,"forecast.shortfall": "First shortfall of {amount} on {date}."
+  ,"forecast.noShortfall": "No projected shortfall in the next 30 days."
+  ,"chat.cashFlowHelp": "Cash flow help"
+  ,"chat.ask": "Ask FinoChat..."
+  ,"chat.send": "Send question"
+  ,"chat.sharingSetting": "Uses the same Gemini sharing setting as"
+  ,"chat.generalQuestions": "General finance questions"
+  ,"chat.askCopilot": "Ask Copilot"
+  ,"chat.placeholder": "Type a question or follow-up…"
+  ,"chat.sendButton": "Send"
+  ,"chat.includeSummary": "Include my FINOVIX summary"
+  ,"chat.summaryPrivacy": "When enabled, Gemini receives your summary with each question sent to it. Individual transactions and account records stay in this browser."
+  ,"chat.recentExchanges": "Gemini also receives up to three recent exchanges from this chat."
+  ,"chat.suggestion10": "Can I afford a 5,000 purchase tomorrow?"
+  ,"chat.depositDifference": "What is the difference between a fixed deposit and a recurring deposit?"
+  ,"chat.tomorrowBalance": "If I spend ₹5,000 tomorrow, what will my balance be?"
+  ,"chat.etfDifference": "What’s the difference between an ETF and a mutual fund?"
+  ,"chat.cardDue": "How does a credit card's minimum due differ from its total due?"
+  ,"chat.stockQuote": "How do I read a stock quote?"
+  ,"chat.latestNifty": "What is the latest NIFTY 50 level?"
+  ,"common.loading": "Loading…"
+  ,"common.go": "Go"
+  ,"common.updating": "Updating…"
+  ,"common.unavailable": "Unavailable"
+  ,"market.search": "Search company or symbol"
+  ,"market.noStock": "No stock found for '{query}'. Try a company name or symbol."
+  ,"market.unavailable": "Stock data is temporarily unavailable"
+  ,"dashboard.adviceReduction": "Reducing {category} spending by 15% could free up {amount} this month."
+  ,"dashboard.adviceDiscretionary": "Track discretionary expenses to see potential savings."
+  ,"settings.theme.dark": "Dark"
+  ,"settings.theme.light": "Light"
+  ,"settings.theme.system": "System"
+  ,"onboarding.title": "Personalize Finovix"
+  ,"onboarding.welcome": "Let's personalize Finovix in 30 seconds. Your answers stay on this device."
+  ,"onboarding.step": "Step {step} of 5"
+  ,"onboarding.q1.title": "What's your main goal right now?"
+  ,"onboarding.q1.hint": "Pick up to 2"
+  ,"onboarding.q1.trackSpending": "Track my spending"
+  ,"onboarding.q1.saveGoal": "Save for something specific"
+  ,"onboarding.q1.cutSubscriptions": "Cut down subscriptions and bills"
+  ,"onboarding.q1.startInvesting": "Start investing"
+  ,"onboarding.q1.staySafe": "Stay safe from online scams"
+  ,"onboarding.q2.title": "How do you keep track of money today?"
+  ,"onboarding.q2.none": "I don't"
+  ,"onboarding.q2.notebookExcel": "Notebook or Excel"
+  ,"onboarding.q2.anotherApp": "Another app"
+  ,"onboarding.q2.bankApp": "My bank app"
+  ,"onboarding.q3.title": "What's your monthly income range?"
+  ,"onboarding.q3.hint": "Optional"
+  ,"onboarding.q3.under25000": "Under ₹25,000"
+  ,"onboarding.q3.range2550": "₹25,000-50,000"
+  ,"onboarding.q3.range50100": "₹50,000-1,00,000"
+  ,"onboarding.q3.over100000": "Above ₹1,00,000"
+  ,"onboarding.q3.preferNot": "Prefer not to say"
+  ,"onboarding.q4.title": "Which spending do you most want to control?"
+  ,"onboarding.q4.hint": "Pick up to 3"
+  ,"onboarding.q4.food": "Food and dining"
+  ,"onboarding.q4.shopping": "Shopping"
+  ,"onboarding.q4.rentBills": "Rent and bills"
+  ,"onboarding.q4.transport": "Transport"
+  ,"onboarding.q4.entertainment": "Entertainment"
+  ,"onboarding.q4.subscriptions": "Subscriptions"
+  ,"onboarding.q5.title": "Which alerts do you want?"
+  ,"onboarding.q5.budget90": "Budget alerts at 90%"
+  ,"onboarding.q5.scamAlerts": "Scam alerts"
+  ,"onboarding.q5.billReminders": "Bill reminders"
+  ,"onboarding.q5.weeklySummary": "Weekly summary"
+  ,"onboarding.back": "Back"
+  ,"onboarding.next": "Next"
+  ,"onboarding.skip": "Skip for now"
+  ,"onboarding.finish": "Finish"
+  ,"onboarding.reviewTitle": "Review your answers"
+  ,"onboarding.notAnswered": "Not answered"
+  ,"onboarding.limitReached": "You can pick up to the shown limit."
+  ,"onboarding.escapeHint": "This survey stays open. Use Skip for now to leave."
+  ,"onboarding.saveError": "Could not save your survey on this device. Check browser storage and try again."
+  ,"onboarding.budgets.title": "Create suggested budgets?"
+  ,"onboarding.budgets.copy": "We can set monthly limits for the spending categories you chose. Existing budgets will not be changed."
+  ,"onboarding.yes": "Yes"
+  ,"onboarding.no": "No"
+  ,"onboarding.preferences": "Your preferences"
+  ,"onboarding.noSavedAnswers": "No saved survey answers yet."
+  ,"onboarding.retake": "Retake survey"
+  ,"onboarding.notifications": "Notification preferences"
+  ,"onboarding.goalPromptTitle": "Ready to start your first goal?"
+  ,"onboarding.goalPromptCopy": "You said you want to save for something specific. Add a goal to plan for it."
+  ,"onboarding.addFirstGoal": "Add your first goal"
+  ,"onboarding.budgetsCreated": "Suggested budgets added to My Plans."
+  ,"onboarding.budgetsExisting": "Those categories already have budgets. Existing budgets were left unchanged."
+}

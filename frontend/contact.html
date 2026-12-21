@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="finovix-dashboard-theme">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="contact.title">Finovix — Contact Support</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+</head>
+<body class="landing-page" data-page="contact">
+  <spline-viewer class="spline-bg" url="/scene.splinecode"></spline-viewer>
+  <div id="bg-scrim" class="bg-scrim" aria-hidden="true"></div>
+
+  <header id="site-header" class="landing-site-header"></header>
+
+  <main class="page-main-offset">
+    <div class="container">
+      <div class="section-header compact-header">
+        <span class="section-kicker" data-i18n="contact.kicker">WE ARE HERE TO HELP</span>
+        <h1 class="section-title" data-i18n="contact.heading">Contact Finovix</h1>
+        <p class="section-subtitle" data-i18n="contact.subtitle">
+          Have a question about importing a bank statement, Gmail alert setup, or privacy controls? Send us a note below.
+        </p>
+      </div>
+
+      <section class="fintech-card">
+        <div class="contact-grid">
+          <div class="contact-details">
+            <span class="badge badge-wheat" data-i18n="contact.badge">SUPPORT &amp; OFFICE</span>
+            <h2 style="margin: 12px 0 8px;" data-i18n="contact.getInTouch">Get in Touch</h2>
+            <p class="card-desc">
+              <span data-i18n="contact.responseBefore">Our team responds within one business day. For data control settings, visit </span><a href="/privacy" class="text-wheat" data-i18n="contact.privacyLink">Privacy &amp; Data Controls</a>.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-item">
+                <span class="channel-label" data-i18n="contact.email">Support Email</span>
+                <a href="mailto:support@finovix.in" class="channel-value">support@finovix.in</a>
+              </div>
+
+              <div class="channel-item">
+                <span class="channel-label" data-i18n="contact.phone">Phone Support (Mon–Sat, 9:30 AM – 6:30 PM IST)</span>
+                <a href="tel:+917948902410" class="channel-value tabular-nums">+91 79 4890 2410</a>
+              </div>
+
+              <div class="channel-item">
+                <span class="channel-label" data-i18n="contact.address">Office Address</span>
+                <address class="channel-value not-italic">
+                  Finovix Labs Pvt. Ltd.<br />
+                  704 Pinnacle Business Park, Corporate Road,<br />
+                  Prahlad Nagar, Ahmedabad, Gujarat 380015, India
+                </address>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-grid-2">
+              <div>
+                <label for="contact-name" class="field-label" data-i18n="contact.name">Your Name</label>
+                <input type="text" id="contact-name" class="fintech-input" placeholder="Aarav Patel" data-i18n-placeholder="contact.namePlaceholder" required />
+              </div>
+              <div>
+                <label for="contact-email" class="field-label" data-i18n="contact.emailAddress">Email Address</label>
+                <input type="email" id="contact-email" class="fintech-input" placeholder="aarav@example.com" data-i18n-placeholder="contact.emailPlaceholder" required />
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-topic" class="field-label" data-i18n="contact.topic">Topic</label>
+              <select id="contact-topic" class="fintech-select">
+                <option value="statement" data-i18n="contact.topicStatement">Bank Statement or Gmail Alert Help</option>
+                <option value="privacy" data-i18n="contact.topicPrivacy">Privacy &amp; Data Question</option>
+                <option value="feature" data-i18n="contact.topicFeature">Suggest a New Feature</option>
+                <option value="general" data-i18n="contact.topicGeneral">General Inquiry</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="contact-message" class="field-label" data-i18n="contact.message">Message</label>
+              <textarea id="contact-message" class="fintech-textarea" rows="4" placeholder="How can we help you?" data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
+            <div id="contact-form-status" class="form-status-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="landing-site-footer"></footer>
+
+  <script src="/i18n.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/app.js"></script>
+  <script>
+    document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contact-name')?.value.trim() || t('contact.defaultName');
+      const status = document.getElementById('contact-form-status');
+      if (status) {
+        status.textContent = t('contact.thanks', { name });
+      }
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

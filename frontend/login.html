@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="finovix-dashboard-theme">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050505" />
+  <title data-i18n="login.title">Login — Finovix AI</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+</head>
+<body class="login-page">
+  <spline-viewer class="spline-bg" url="/scene.splinecode"></spline-viewer>
+  <div class="bg-scrim" aria-hidden="true"></div>
+
+  <main class="login-main">
+    <a class="login-brand landing-brand" href="/" aria-label="Finovix AI home">
+      <span class="landing-brand-mark" aria-hidden="true">F<span>.</span></span>
+      <span>Finovix <b>AI</b></span>
+    </a>
+
+    <section class="login-content" aria-labelledby="login-title">
+      <div class="eyebrow-badge">
+        <span class="eyebrow-dot"></span>
+        <span data-i18n="login.eyebrow">YOUR MONEY, IN FOCUS</span>
+      </div>
+      <h1 class="login-title" id="login-title" data-i18n="login.heading">Welcome back</h1>
+      <p class="login-subtitle" data-i18n="login.subtitle">Sign in to continue to your Finovix dashboard.</p>
+
+      <div class="fintech-card login-card" id="login-card">
+        <form id="login-form" novalidate>
+          <div class="login-field">
+            <label for="login-id" data-i18n="login.id">Email / User ID</label>
+            <input
+              id="login-id"
+              name="loginId"
+              type="text"
+              inputmode="email"
+              autocomplete="username"
+              placeholder="you@example.com"
+              data-i18n-placeholder="login.idPlaceholder"
+              required
+            />
+          </div>
+
+          <div class="login-field">
+            <label for="login-password" data-i18n="login.password">Password</label>
+            <div class="login-password-wrap">
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                data-i18n-placeholder="login.passwordPlaceholder"
+                required
+              />
+              <button
+                class="login-password-toggle"
+                id="password-toggle"
+                type="button"
+                aria-label="Show password"
+                data-i18n-aria-label="login.showPassword"
+                aria-pressed="false"
+                data-i18n="login.show">Show</button>
+            </div>
+          </div>
+
+          <p class="login-error" id="login-error" role="alert" aria-live="polite" hidden></p>
+          <button class="btn btn-primary login-submit" id="login-submit" type="submit" data-i18n="login.submit">Login</button>
+          <p class="login-demo-hint"><span data-i18n="login.demo">Demo access:</span> <strong>demo@finovix.in</strong> / <strong>Demo@123</strong></p>
+        </form>
+      </div>
+
+      <a class="login-back-link" href="/" data-i18n="login.back">← Back to home</a>
+    </section>
+  </main>
+  <script src="/i18n.js"></script>
+  <script src="/auth.js"></script>
+</body>
+</html>
